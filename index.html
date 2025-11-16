@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advocates For Change (AFC) | Culture & Climate Transformation</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Playfair Display (Serif) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --c-primary-dark: #1A1A1A; /* Black/Dark Background */
+            --c-text: #4B5563;        /* Dark Gray Text */
+            --c-gold: #DAA520;        /* Gold Accent (from logo) */
+            --c-background: #F8F8F8;  /* Very Light Gray Background */
+            --c-card-bg: #FFFFFF;     /* White Card Background */
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+            /* Removed: Watermark SVG variable */
+        }
+        body {
+            font-family: var(--font-serif);
+            color: var(--c-primary-dark);
+            /* Background Texture Only */
+            background-color: var(--c-background);
+            background-image: radial-gradient(var(--c-text) 0.5px, transparent 0.5px),
+                              radial-gradient(var(--c-text) 0.5px, var(--c-background) 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px; 
+            background-blend-mode: multiply;
+        }
+        .header-bg {
+            background-color: var(--c-primary-dark);
+            font-family: var(--font-sans);
+        }
+        h2, h3 {
+            font-family: var(--font-serif);
+        }
+        p, a, button, span {
+            font-family: var(--font-sans);
+        }
+        .section-card {
+            background-color: var(--c-card-bg);
+            border-radius: 1rem;
+            padding: 2.5rem; 
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); 
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+        }
+        .section-card:hover {
+            transform: translateY(-8px); 
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+            border-color: var(--c-gold); 
+        }
+        .cta-button {
+            background-color: var(--c-gold);
+            color: var(--c-primary-dark);
+            font-weight: 700;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            box-shadow: 0 4px 10px rgba(218, 165, 32, 0.6); 
+            transition: background-color 0.2s, box-shadow 0.2s, transform 0.2s;
+        }
+        .cta-button:hover {
+            background-color: #C5941C; 
+            transform: translateY(-1px);
+        }
+        /* Custom AFC SVG Style for HEADER */
+        .afc-logo-svg path {
+            fill: var(--c-gold);
+            transition: fill 0.3s;
+        }
+        .afc-logo-svg:hover path {
+            fill: #C5941C;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="header-bg shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 max-w-6xl py-4 flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-black flex items-center space-x-3 text-white">
+                <!-- AFC Logo SVG -->
+                <svg class="afc-logo-svg w-10 h-10" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 5 L95 95 L5 95 Z" fill="none" stroke="var(--c-gold)" stroke-width="5"/>
+                    <path d="M48 20 L25 80 L35 80 L40 65 L60 65 L65 80 L75 80 L52 20 Z M42 45 L58 45 L50 25 Z" fill="var(--c-gold)"/>
+                </svg>
+                <span class="text-white">ADVOCATES FOR CHANGE</span>
+            </h1>
+            <nav>
+                <!-- NAVIGATION LINK -->
+                <a href="https://projectuphl.netlify.app/" target="_blank" class="text-sm font-bold px-4 py-2 rounded-full text-white transition cta-button" style="background-color: var(--c-gold); color: var(--c-primary-dark);">
+                    Launch Project U Portal
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <main class="py-20 md:py-32">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-4 hero-text">
+                Specializing in Culture & Climate Transformation
+            </h2>
+            <p class="text-xl md:text-2xl text-gray-700 max-w-3xl mx-auto mb-10">
+                AFC is a specialized initiative of the <b>Community Restoration Initiative</b> non-profit organization. We embed sustainable social-emotional learning to build lasting institutional competence.
+            </p>
+
+            <div class="section-card mx-auto max-w-2xl text-left" style="border-left: 5px solid var(--c-gold);">
+                <h3 class="text-3xl font-bold mb-3" style="color: var(--c-primary-dark);">Our Focus: Social Emotional Learning & Intervention</h3>
+                <p class="text-lg text-gray-600 mb-4">
+                    Our core expertise lies in <b>Social Emotional Learning (SEL)</b> with a powerful emphasis on <b>compassionate restorative intervention</b>. We shift climates away from punitive models toward systems that stabilize individual emotional health and, consequently, improve collective well-being.
+                </p>
+                <p class="text-sm text-gray-500 italic">
+                    Utilizing proprietary IP developed by Revel Strategy Consulting, led by Carlton Washington.
+                </p>
+            </div>
+            
+            <!-- MAIN CTA LINK -->
+            <a href="https://projectuphl.netlify.app/" target="_blank" class="cta-button inline-block mt-10">
+                Explore the Project U Framework
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-10 header-bg text-white">
+        <div class="container mx-auto px-4 max-w-6xl text-center">
+            <p class="text-sm text-gray-400">© 2025 Advocates For Change (AFC) | An Initiative of the Community Restoration Initiative</p>
+        </div>
+    </footer>
+
+</body>
+</html>
